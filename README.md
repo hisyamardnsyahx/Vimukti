@@ -2,6 +2,10 @@
 
 A 2D side-scrolling action game built with Java and [libGDX](https://libgdx.com/) (LWJGL3).
 
+## UI Preview
+
+![Vimukti game menu](docs/screenshots/menu.png)
+
 ## Gameplay
 
 Battle through three sequential enemy stages and defeat the final boss:
